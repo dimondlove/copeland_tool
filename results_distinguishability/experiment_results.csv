@@ -1,0 +1,12 @@
+﻿m;n;preference_type;K;unordered_profiles_theory;ordered_profiles_theory;unordered_profiles;ordered_profiles_checked;pairwise_mismatches;copeland_score_mismatches;borda_score_mismatches;winner_set_mismatches;any_mismatches;all_equal;seconds
+3;3;weak;13;455;2197;455;2197;0;0;0;0;0;True;0.032
+3;4;weak;13;1820;28561;1820;28561;0;0;0;0;0;True;0.157
+3;5;weak;13;6188;371293;6188;371293;0;0;0;0;0;True;1.272
+3;3;strict;6;56;216;56;216;0;0;0;0;0;True;0.004
+3;4;strict;6;126;1296;126;1296;0;0;0;0;0;True;0.011
+3;5;strict;6;252;7776;252;7776;0;0;0;0;0;True;0.034
+3;6;strict;6;462;46656;462;46656;0;0;0;0;0;True;0.165
+4;3;weak;75;73150;421875;73150;421875;0;0;0;0;0;True;4.495
+4;3;strict;24;2600;13824;2600;13824;0;0;0;0;0;True;0.144
+4;4;strict;24;17550;331776;17550;331776;0;0;0;0;0;True;1.719
+5;3;strict;120;295240;1728000;295240;1728000;0;0;0;0;0;True;15.89
